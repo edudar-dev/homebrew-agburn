@@ -1,30 +1,30 @@
 class Agburn < Formula
   desc "Per-session cost and token usage for AI coding agents"
   homepage "https://agburn.edudar.dev"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/edudar/agburn/releases/download/v#{version}/agburn-#{version}-macos-arm64.tar.gz"
-      sha256 "96a7c1eccde77e78f8a2c4256632a10dd0690019c37a1ce85727c3f07f036df2"
+      sha256 "72c1502611d1221e93aa9afd018b7695009d46bb5f5122867aef2ebef7b152cf"
     end
 
     on_intel do
       url "https://github.com/edudar/agburn/releases/download/v#{version}/agburn-#{version}-macos-x64.tar.gz"
-      sha256 "a4b53825aeb42f2d31cad3e906af0837e8aba3ff54c81c2a3bb6eac17bb8997a"
+      sha256 "7edc58eca355a5174e35f5d4efe6e82eaaf7d7b73ae7044b116ac1eb9be95a65"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/edudar/agburn/releases/download/v#{version}/agburn-#{version}-linux-arm64.tar.gz"
-      sha256 "552b606469036932ae0e08dd7c1281523c0f7443245de8b44f806bd79fb89baa"
+      sha256 "bd82fc86e5458fea16528f0e289e97d1aeb411c7145f5336dde390a06e153e69"
     end
 
     on_intel do
       url "https://github.com/edudar/agburn/releases/download/v#{version}/agburn-#{version}-linux-x64.tar.gz"
-      sha256 "743c534b5a4f132eebc9f95f0f2d5ea8fac8cab837183369d6872c22101d08cf"
+      sha256 "7f7a16d4366cdc149cbae58e6edcfbcc8e0ed2cc9de79f5c788709e22b92d437"
     end
   end
 
