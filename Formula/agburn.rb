@@ -1,6 +1,6 @@
 class Agburn < Formula
   desc "Per-session cost and token usage for AI coding agents"
-  homepage "https://github.com/edudar/agburn"
+  homepage "https://agburn.edudar.dev"
   version "0.1.0"
   license "MIT"
 
